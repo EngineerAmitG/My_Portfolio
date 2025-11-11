@@ -1,0 +1,16 @@
+{
+  "name": "my-portfolio-root",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "amit": "npm --prefix portfolio-frontend run dev"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "axios": "^1.13.1",
+    "framer-motion": "^12.23.24",
+    "lucide-react": "^0.552.0",
+    "react-intersection-observer": "^10.0.0",
+    "react-router-dom": "^7.9.5"
+  }
+}
